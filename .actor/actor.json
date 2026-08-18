@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "youtube-shorts-scraper-ai",
+  "title": "YouTube Shorts Scraper & AI Analytics Pro",
+  "description": "Extract YouTube Shorts data from channels or keyword search. Get video URLs, captions, timestamps, views, likes, comments, channel info, and AI transcript summaries.",
+  "version": "1.0.0",
+  "meta": {
+    "category": "SOCIAL_MEDIA"
+  },
+  "dockerfile": "./Dockerfile",
+  "output": "./output_schema.json"
+}

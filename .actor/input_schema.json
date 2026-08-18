@@ -1,0 +1,29 @@
+{
+  "title": "YouTube Shorts Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "channel_handle": {
+      "title": "YouTube Channel Handle",
+      "type": "string",
+      "description": "YouTube channel handle or channel URL (e.g. rainbowicecream9780).",
+      "editor": "textfield",
+      "prefill": "rainbowicecream9780"
+    },
+    "search_keyword": {
+      "title": "Search Term / Hashtag",
+      "type": "string",
+      "description": "Keyword query or hashtag search term (e.g. viral tech gadgets).",
+      "editor": "textfield",
+      "prefill": "viral tech gadgets"
+    },
+    "max_results": {
+      "title": "Maximum Shorts per Search",
+      "type": "integer",
+      "description": "Maximum number of YouTube Shorts videos to scrape.",
+      "editor": "number",
+      "default": 20,
+      "prefill": 20
+    }
+  }
+}
