@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "youtube-shorts-scraper-ai",
-  "title": "YouTube Shorts Scraper & AI Analytics Pro",
-  "description": "Extract YouTube Shorts data from channels or keyword search. Get video URLs, captions, timestamps, views, likes, comments, channel info, and AI transcript summaries.",
+  "title": "YouTube Shorts Scraper & AI Transcript Extractor Pro",
+  "description": "Scrape YouTube Shorts by channel or keyword. Get video URLs, views, likes, comments, upload dates, plus AI transcript summaries and viral engagement rates. Unlimited fast extraction at just $1.99/1k shorts—50% cheaper than legacy scrapers! No quota limits.",
   "version": "1.0.0",
   "meta": {
     "category": "SOCIAL_MEDIA"
